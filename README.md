@@ -1,7 +1,8 @@
 # Codeforces solutions
 
-| Name               | Code |  Status  | Language |    Date    |
-| :----------------- | :--: | :------: | :------: | :--------: |
-| Watermelon         |  4A  | ACCEPTED |  C++17   | 01.06.2026 |
-| Way Too Long Words | 71A  | ACCEPTED |  C++17   | 01.06.2026 |
-| Team               | 231A | ACCEPTED |  C++17   | 01.06.2026 |
+| Name               | Code  |  Status  | Difficulty | Language |    Date    |
+| :----------------- | :---: | :------: | ---------: | -------: | :--------: |
+| Watermelon         |  4A   | ACCEPTED |        800 |    C++17 | 01.06.2026 |
+| Way Too Long Words |  71A  | ACCEPTED |        800 |    C++17 | 01.06.2026 |
+| Team               | 231A  | ACCEPTED |        800 |    C++17 | 01.06.2026 |
+| Make It Increasing | 1675B | ACCEPTED |        900 |    C++17 | 01.06.2026 |
