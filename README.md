@@ -6,3 +6,4 @@
 | Way Too Long Words |  71A  | ACCEPTED |        800 |    C++17 | 01.06.2026 |
 | Team               | 231A  | ACCEPTED |        800 |    C++17 | 01.06.2026 |
 | Make It Increasing | 1675B | ACCEPTED |        900 |    C++17 | 01.06.2026 |
+| Bit++              | 282A  | ACCEPTED |        800 |    C++17 | 04.06.2026 |
