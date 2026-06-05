@@ -7,4 +7,4 @@
 | Team               | 231A  | ACCEPTED |        800 |    C++17 | 01.06.2026 |
 | Make It Increasing | 1675B | ACCEPTED |        900 |    C++17 | 01.06.2026 |
 | Bit++              | 282A  | ACCEPTED |        800 |    C++17 | 04.06.2026 |
-| Spring             | 2204C |   TLE    |       1000 |    C++17 | 05.06.2026 |
+| Spring             | 2204C | ACCEPTED |       1000 |    C++17 | 05.06.2026 |

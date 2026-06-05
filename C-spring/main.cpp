@@ -4,52 +4,9 @@ using namespace std;
 
 ll t, a, b, c, m, aa, bb, cc, af, bf, cf;
 
-// ll lcm(ll a, ll b) {
-//   ll _a = a;
-//   ll _b = b;
-//   while(a != b) {
-//     if(a < b) a += _a;
-//     if(b < a) b += _b;
-//   }
-//   return a;
-// }
-
+// silly me...
 ll lcm(ll a, ll b) {
-  unordered_multiset<int> as;
-  unordered_multiset<int> bs;
-  ll ans = 1;
-
-  while(a != 1) {
-    for(ll i = 2; i <= a; i++) {
-      if(a % i == 0) {
-        as.insert(i);
-        a /= i;
-        break;
-      }
-    }
-  }
-
-  while(b != 1) {
-    for(ll i = 2; i <= b; i++) {
-      if(b % i == 0) {
-        bs.insert(i);
-        b /= i;
-        break;
-      }
-    }
-  }
-
-  for(ll x : as) {
-    if(bs.find(x) != bs.end()) {
-      bs.erase(bs.find(x));
-    }
-    ans *= x;
-  }
-  for(ll x : bs) {
-    ans *= x;
-  }
-
-  return ans;
+  return (a / gcd(a, b)) * b;
 }
 
 int main() {
